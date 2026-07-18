@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management System",
+  "description": "A comprehensive cloud hospital management system featuring role-based dashboards for admins, doctors, and patients, with integrated appointment booking, billing, pharmacy stock, and lab report modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
